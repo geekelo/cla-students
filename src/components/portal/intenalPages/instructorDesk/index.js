@@ -115,6 +115,24 @@ function InstructorDesk() {
            course.course_stats.user_cbt_stats.cbt_points;
   }
 
+  // Program levels in ascending order: Believer -> Minister -> Leader
+  const getCourseLevelRank = (course) => {
+    const name = (course.course_name || '').toLowerCase();
+    if (name.includes('leader')) return 3;
+    if (name.includes('minister')) return 2;
+    if (name.includes('believer')) return 1;
+    return 0;
+  };
+
+  // Most recent (highest) course level first; newer course IDs break ties
+  const sortCoursesByLevel = (courses) => {
+    return [...courses].sort((a, b) => {
+      const rankDiff = getCourseLevelRank(b) - getCourseLevelRank(a);
+      if (rankDiff !== 0) return rankDiff;
+      return (Number(b.course_id) || 0) - (Number(a.course_id) || 0);
+    });
+  };
+
   const generatePerformancePDF = () => {
     console.log('🔍 PDF generation started');
     console.log('🔍 Selected cohort:', selectedCohort);
@@ -378,7 +396,7 @@ function InstructorDesk() {
                 
                 <div className="student-courses">
                   <h4 className="courses-title">Enrolled Courses</h4>
-                  {student.courses.map((course) => (
+                  {sortCoursesByLevel(student.courses).map((course) => (
                     <div key={course.course_id} className="course-card">
                       <h5 className="course-name">{course.course_name}</h5>
                       <div className="stat-box assignment">

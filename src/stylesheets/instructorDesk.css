@@ -11,7 +11,7 @@
 }
 
 .desk-title {
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: bold;
   text-align: center;
   margin-bottom: 20px;
@@ -29,9 +29,9 @@
 .action-button {
   background-color: rgba(68,46,121,255);
   color: white;
-  padding: 10px 20px;
-  font-size: 1rem;
-  font-weight: bold;
+  padding: 8px 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
   border: none;
   border-radius: 8px;
   cursor: pointer;
@@ -77,14 +77,14 @@
 }
 
 .stat-card h2 {
-  font-size: 1.25rem;
+  font-size: 0.9rem;
   font-weight: bold;
   margin-bottom: 10px;
   color: #555;
 }
 
 .stat-card p {
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: bold;
   color: #bea7ff; /* Changed to light purple to match dashboard stats */
 }
@@ -129,7 +129,7 @@
   gap: 0.5rem;
   color: #333;
   font-weight: 500;
-  font-size: 1rem;
+  font-size: 0.85rem;
   white-space: nowrap;
 }
 
@@ -145,7 +145,7 @@
   border-radius: 4px;
   background-color: white;
   color: #333;
-  font-size: 0.95rem;
+  font-size: 0.8rem;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -165,8 +165,8 @@
   color: white;
   border: none;
   border-radius: 4px;
-  padding: 0.75rem 1.5rem;
-  font-size: 0.95rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.8rem;
   cursor: pointer;
   transition: all 0.2s ease;
   display: flex;
@@ -193,8 +193,8 @@
   color: white;
   border: none;
   border-radius: 4px;
-  padding: 0.75rem 1.5rem;
-  font-size: 0.95rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.8rem;
   cursor: pointer;
   transition: all 0.2s ease;
   display: flex;
@@ -285,7 +285,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 1.5rem;
+  font-size: 1.15rem;
   color: rgba(68, 46, 121, 1);
   margin-bottom: 20px;
   padding-bottom: 10px;
@@ -330,7 +330,7 @@
   align-items: center;
   justify-content: center;
   color: white;
-  font-size: 1.8rem;
+  font-size: 1.3rem;
   flex-shrink: 0;
   box-shadow: 0 4px 8px rgba(68, 46, 121, 0.2);
 }
@@ -341,7 +341,7 @@
 
 .student-name {
   margin: 0 0 8px;
-  font-size: 1.3rem;
+  font-size: 1rem;
   font-weight: 600;
   color: #2c3e50;
 }
@@ -354,7 +354,7 @@
 
 .student-email, .student-id {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.72rem;
   color: #6c757d;
   display: flex;
   align-items: center;
@@ -366,7 +366,7 @@
 }
 
 .courses-title {
-  font-size: 1.1rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: rgba(68, 46, 121, 1);
   margin: 0 0 15px 0;
@@ -395,7 +395,7 @@
 
 .course-name {
   margin: 0 0 12px 0;
-  font-size: 1rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: #2c3e50;
   padding-bottom: 8px;
@@ -424,7 +424,7 @@
 
 .stat-box .stat-label {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.62rem;
   color: #6c757d;
   font-weight: 500;
   margin-bottom: 4px;
@@ -434,7 +434,7 @@
 
 .stat-box .stat-value {
   display: block;
-  font-size: 1.1rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: #2c3e50;
 }
@@ -465,7 +465,7 @@
   background-color: #f8f9fa;
   border-radius: 8px;
   color: #6c757d;
-  font-size: 1.1rem;
+  font-size: 0.95rem;
 }
 
 /* Mobile responsive adjustments */
@@ -497,7 +497,7 @@
   }
   
   .student-name {
-    font-size: 1.1rem;
+    font-size: 0.95rem;
   }
   
   .course-card {
@@ -505,6 +505,6 @@
   }
   
   .section-title {
-    font-size: 1.3rem;
+    font-size: 1.05rem;
   }
 }
