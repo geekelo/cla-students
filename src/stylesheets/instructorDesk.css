@@ -361,6 +361,10 @@
   gap: 8px;
 }
 
+.student-email {
+  font-size: 0.82rem;
+}
+
 .student-courses {
   margin-top: 15px;
 }
